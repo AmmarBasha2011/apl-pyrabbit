@@ -1,20 +1,20 @@
 {
-  "name": "pyrabbit",
-  "package": "pyrabbit",
-  "version": "1.0.0",
-  "title": "مكتبة pyrabbit — مكتبة pyrabbit للغة APL للغة APL",
-  "description": "مكتبة pyrabbit للغة APL. كلمات عربية للغة APL تلف حزمة pyrabbit.",
-  "entry": "pyrabbit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyrabbit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyrabbit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyrabbit"
+ "name": "pyrabbit",
+ "package": "pyrabbit",
+ "version": "1.0.0",
+ "title": "مكتبة pyrabbit للغة APL",
+ "description": "مكتبة pyrabbit للغة APL. كلمات عربية للغة APL تلف حزمة pyrabbit.",
+ "entry": "pyrabbit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyrabbit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyrabbit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyrabbit"
 }
